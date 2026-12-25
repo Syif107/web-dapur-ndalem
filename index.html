@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f5a43">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dapur Ndalem — Absensi Kegiatan</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css?v=20261219-1">
+</head>
+<body class="app-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/dashboard" aria-label="Dapur Ndalem">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M10 25h28c0 8.5-6.3 15-14 15S10 33.5 10 25Z" fill="currentColor" opacity=".92"/>
+            <path d="M8 25h32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 21c0-5.2 3.6-9.4 9-11-.4 5.8-3.8 9.6-9 11Z" fill="currentColor" opacity=".8"/>
+            <path d="M23 21c-1.2-4.6-4.7-7.6-9.6-8.4 1.4 4.9 4.7 7.8 9.6 8.4Z" fill="currentColor" opacity=".55"/>
+          </svg>
+        </div>
+        <span class="brand-text">
+          <strong>Dapur Ndalem</strong>
+          <small>Absensi Kegiatan</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <a href="#/dashboard" class="nav-link" data-view="dashboard">Dashboard</a>
+        <a href="#/kegiatan" class="nav-link" data-view="kegiatan">Kegiatan</a>
+        <a href="#/rekap" class="nav-link" data-view="rekap">Rekap</a>
+        <a href="#/panduan" class="nav-link" data-view="panduan">Panduan</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="user-chip" id="user-chip"></span>
+        <span class="status-dot" id="bot-status" title="Status bot Telegram">Bot</span>
+        <button id="logout-button" type="button" class="button button-ghost button-small">Keluar</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <div class="loading-page">
+      <div class="skeleton skeleton-title"></div>
+      <div class="skeleton skeleton-block"></div>
+    </div>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js?v=20261219-5" type="module"></script>
+</body>
+</html>
