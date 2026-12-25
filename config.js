@@ -1,3 +1,3 @@
 window.DAPUR_CONFIG = {
-  "apiBase": "https://compressed-keyboards-varying-series.trycloudflare.com/dapur-ndalem"
+  "apiBase": "https://systems-roger-cell-bbs.trycloudflare.com/dapur-ndalem"
 };
