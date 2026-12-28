@@ -1,3 +1,3 @@
 window.DAPUR_CONFIG = {
-  "apiBase": "https://manhattan-fighters-murray-arthur.trycloudflare.com/dapur-ndalem"
+  "apiBase": "https://worldcat-eagle-natural-rentals.trycloudflare.com/dapur-ndalem"
 };
