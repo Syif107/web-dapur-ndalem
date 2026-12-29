@@ -1,3 +1,3 @@
 window.DAPUR_CONFIG = {
-  "apiBase": "https://worldcat-eagle-natural-rentals.trycloudflare.com/dapur-ndalem"
+  "apiBase": "https://satin-excellence-over-isle.trycloudflare.com/dapur-ndalem"
 };
