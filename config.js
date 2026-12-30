@@ -1,3 +1,3 @@
 window.DAPUR_CONFIG = {
-  "apiBase": "https://satin-excellence-over-isle.trycloudflare.com/dapur-ndalem"
+  "apiBase": "https://employees-drainage-die-bands.trycloudflare.com/dapur-ndalem"
 };
