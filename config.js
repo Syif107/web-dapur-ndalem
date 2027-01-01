@@ -1,3 +1,3 @@
 window.DAPUR_CONFIG = {
-  "apiBase": "https://mobiles-tackle-fisheries-washington.trycloudflare.com/dapur-ndalem"
+  "apiBase": "https://dui-lightweight-advanced-ordered.trycloudflare.com/dapur-ndalem"
 };
