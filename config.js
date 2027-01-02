@@ -1,3 +1,3 @@
 window.DAPUR_CONFIG = {
-  "apiBase": "https://dui-lightweight-advanced-ordered.trycloudflare.com/dapur-ndalem"
+  "apiBase": "https://changes-scales-linking-thanksgiving.trycloudflare.com/dapur-ndalem"
 };
